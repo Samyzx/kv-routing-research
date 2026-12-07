@@ -1,0 +1,110 @@
+I1129 12:12:42.021055       1 cmd.go:61] "Starting inference simulator" engine="vllm"
+I1129 12:12:42.021689       1 config.go:1309] "Configuration:" =<
+	{
+	  "DevMode": false,
+	  "DisplayModelName": "demo",
+	  "IP": "127.0.0.1",
+	  "PodName": "",
+	  "PodNameSpace": "",
+	  "data-parallel-rank": -1,
+	  "data-parallel-size": 1,
+	  "dataset": {
+	    "dataset-in-memory": false,
+	    "dataset-path": "",
+	    "dataset-table-name": "llmd",
+	    "dataset-url": ""
+	  },
+	  "default-embedding-dimensions": 384,
+	  "enable-legacy-render": false,
+	  "enable-metrics": true,
+	  "enable-request-id-headers": false,
+	  "enable-sleep-mode": false,
+	  "engine": "vllm",
+	  "failure-injection-rate": 0,
+	  "failure-types": null,
+	  "fake-metrics": null,
+	  "fake-metrics-refresh-interval": "100ms",
+	  "global-cache-hit-threshold": 0,
+	  "image-emission-rate": 0,
+	  "kvcache": {
+	    "block-size": 16,
+	    "enable-kvcache": true,
+	    "event-batch-size": 1,
+	    "hash-seed": "42",
+	    "kv-cache-dtype": "auto",
+	    "kv-cache-size": 2,
+	    "kv-events-replay-endpoint": "",
+	    "kv-events-replay-queue-size": 1024,
+	    "use-vllm-map-event-format": true,
+	    "zmq-endpoint": "tcp://*:5557",
+	    "zmq-topic": ""
+	  },
+	  "latencies": {
+	    "inter-token-latency": "0s",
+	    "inter-token-latency-std-dev": "0s",
+	    "kv-cache-transfer-latency": "0s",
+	    "kv-cache-transfer-latency-std-dev": "0s",
+	    "kv-cache-transfer-time-per-token": "0s",
+	    "kv-cache-transfer-time-std-dev": "0s",
+	    "prefill-overhead": "0s",
+	    "prefill-time-per-token": "0s",
+	    "prefill-time-std-dev": "0s",
+	    "time-factor-under-load": 1,
+	    "time-to-first-token": "0s",
+	    "time-to-first-token-std-dev": "0s",
+	    "time-to-generate-image": "0s",
+	    "time-to-generate-image-std-dev": "0s"
+	  },
+	  "latency-calculator": "",
+	  "log-http": false,
+	  "lora": {
+	    "lora-modules": null,
+	    "max-cpu-loras": 1,
+	    "max-loras": 1
+	  },
+	  "max-model-len": 1024,
+	  "max-num-seqs": 5,
+	  "max-request-body-size-mb": 4,
+	  "max-waiting-queue-length": 1000,
+	  "mm-encoder-only": false,
+	  "mm-render-timeout": "1m0s",
+	  "mode": "random",
+	  "model": "demo",
+	  "omni": false,
+	  "port": 8000,
+	  "render-timeout": "30s",
+	  "render-url": "",
+	  "seed": 42,
+	  "served-model-name": [
+	    "demo"
+	  ],
+	  "ssl": {
+	    "self-signed-certs": false,
+	    "ssl-certfile": "",
+	    "ssl-keyfile": ""
+	  },
+	  "startup-duration": "0s",
+	  "stream-interval": 1,
+	  "strict": false,
+	  "tool-calls": {
+	    "max-tool-call-array-param-length": 5,
+	    "max-tool-call-integer-param": 100,
+	    "max-tool-call-number-param": 100,
+	    "min-tool-call-array-param-length": 1,
+	    "min-tool-call-integer-param": 0,
+	    "min-tool-call-number-param": 0,
+	    "object-tool-call-not-required-field-probability": 50,
+	    "skip-tool-validation": false,
+	    "tool-call-extra-call-probability": 45,
+	    "tool-call-not-required-param-probability": 50
+	  }
+	}
+ >
+I1129 12:12:42.021887       1 tokenizer.go:106] "--render-url not set, using simulated tokenizer" model="demo"
+I1129 12:12:42.027169       1 context.go:304] "No dataset path or URL provided, using random text for responses"
+I1129 12:12:42.027216       1 block_cache.go:133] "Starting KV cache"
+I1129 12:12:42.027766       1 communication.go:130] "Starting communication layer"
+I1129 12:12:42.027984       1 simulator.go:262] "Start processing routine"
+I1129 12:12:42.028577       1 grpc.go:142] "Server starting" protocol="gRPC" port=8000
+I1129 12:12:42.028761       1 http.go:132] "Server starting" protocol="HTTP" port=8000
+zmq4: could not open a ZMTP connection with "tcp://*:5557": zmq4: could not initialize ZMTP connection: zmq4: peer="PUB" not compatible with "PUB"

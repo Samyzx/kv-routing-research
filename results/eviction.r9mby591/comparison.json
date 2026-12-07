@@ -1,0 +1,118 @@
+{
+  "healthy": [
+    {
+      "phase": "cold",
+      "topic": "kv@127.0.0.1:8000@demo",
+      "sequence": 0,
+      "dropped": false,
+      "payload_bytes": 297,
+      "original_blocks": 2
+    },
+    {
+      "phase": "pressure",
+      "topic": "kv@127.0.0.1:8000@demo",
+      "sequence": 1,
+      "dropped": false,
+      "payload_bytes": 65,
+      "original_blocks": 1
+    },
+    {
+      "phase": "pressure",
+      "topic": "kv@127.0.0.1:8000@demo",
+      "sequence": 2,
+      "dropped": false,
+      "payload_bytes": 65,
+      "original_blocks": 0
+    },
+    {
+      "phase": "pressure",
+      "topic": "kv@127.0.0.1:8000@demo",
+      "sequence": 3,
+      "dropped": false,
+      "payload_bytes": 297,
+      "original_blocks": 0
+    },
+    {
+      "phase": "revisit",
+      "topic": "kv@127.0.0.1:8000@demo",
+      "sequence": 4,
+      "dropped": false,
+      "payload_bytes": 65,
+      "original_blocks": 0
+    },
+    {
+      "phase": "revisit",
+      "topic": "kv@127.0.0.1:8000@demo",
+      "sequence": 5,
+      "dropped": false,
+      "payload_bytes": 65,
+      "original_blocks": 0
+    },
+    {
+      "phase": "revisit",
+      "topic": "kv@127.0.0.1:8000@demo",
+      "sequence": 6,
+      "dropped": false,
+      "payload_bytes": 297,
+      "original_blocks": 2
+    }
+  ],
+  "omitted": [
+    {
+      "phase": "cold",
+      "topic": "kv@127.0.0.1:8000@demo",
+      "sequence": 0,
+      "dropped": false,
+      "payload_bytes": 297,
+      "original_blocks": 2
+    },
+    {
+      "phase": "pressure",
+      "topic": "kv@127.0.0.1:8000@demo",
+      "sequence": 1,
+      "dropped": true,
+      "payload_bytes": 65,
+      "original_blocks": 2
+    },
+    {
+      "phase": "pressure",
+      "topic": "kv@127.0.0.1:8000@demo",
+      "sequence": 2,
+      "dropped": false,
+      "payload_bytes": 65,
+      "original_blocks": 1
+    },
+    {
+      "phase": "pressure",
+      "topic": "kv@127.0.0.1:8000@demo",
+      "sequence": 3,
+      "dropped": false,
+      "payload_bytes": 297,
+      "original_blocks": 1
+    },
+    {
+      "phase": "revisit",
+      "topic": "kv@127.0.0.1:8000@demo",
+      "sequence": 4,
+      "dropped": false,
+      "payload_bytes": 65,
+      "original_blocks": 1
+    },
+    {
+      "phase": "revisit",
+      "topic": "kv@127.0.0.1:8000@demo",
+      "sequence": 5,
+      "dropped": false,
+      "payload_bytes": 65,
+      "original_blocks": 1
+    },
+    {
+      "phase": "revisit",
+      "topic": "kv@127.0.0.1:8000@demo",
+      "sequence": 6,
+      "dropped": false,
+      "payload_bytes": 297,
+      "original_blocks": 2
+    }
+  ]
+}

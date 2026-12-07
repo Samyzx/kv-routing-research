@@ -1,0 +1,1 @@
+{"id":"cmpl-2f7cbaad-73d8-51cf-ac6f-0bc3921c5242","model":"demo","object":"text_completion","created":1795951662,"usage":{"prompt_tokens":128,"completion_tokens":1,"total_tokens":129,"prompt_tokens_details":{"cached_tokens":128}},"choices":[{"index":0,"finish_reason":"length","text":"I "}]}

@@ -1,0 +1,28 @@
+{
+  "request": {
+    "model": "demo",
+    "prompt": "red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red ",
+    "max_tokens": 1
+  },
+  "response": {
+    "id": "cmpl-e4059423-e80a-5ae9-907a-9bcb0ef160bc",
+    "model": "demo",
+    "object": "text_completion",
+    "created": 1795954363,
+    "usage": {
+      "prompt_tokens": 32,
+      "completion_tokens": 1,
+      "total_tokens": 33,
+      "prompt_tokens_details": {
+        "cached_tokens": 32
+      }
+    },
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "length",
+        "text": "The "
+      }
+    ]
+  }
+}

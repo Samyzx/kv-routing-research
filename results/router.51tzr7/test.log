@@ -1,0 +1,56 @@
+=== RUN   TestCapturedEviction
+=== RUN   TestCapturedEviction/delivered
+    captured_test.go:127: after 500ms quiet: original=1 replay_requests_since_warmup=0
+    captured_test.go:144: before revisit: original=0 replacement=2 extra_replay_requests=0 last_start=0
+=== RUN   TestCapturedEviction/withheld
+    captured_test.go:127: after 500ms quiet: original=2 replay_requests_since_warmup=0
+    captured_test.go:144: before revisit: original=0 replacement=2 extra_replay_requests=1 last_start=1
+=== RUN   TestCapturedEviction/withheld_no_replay
+    captured_test.go:127: after 500ms quiet: original=2 replay_requests_since_warmup=0
+    captured_test.go:144: before revisit: original=1 replacement=2 extra_replay_requests=0 last_start=0
+=== RUN   TestCapturedEviction/delivered_no_replay
+    captured_test.go:127: after 500ms quiet: original=1 replay_requests_since_warmup=0
+    captured_test.go:144: before revisit: original=0 replacement=2 extra_replay_requests=0 last_start=0
+--- PASS: TestCapturedEviction (2.69s)
+    --- PASS: TestCapturedEviction/delivered (0.67s)
+    --- PASS: TestCapturedEviction/withheld (0.68s)
+    --- PASS: TestCapturedEviction/withheld_no_replay (0.67s)
+    --- PASS: TestCapturedEviction/delivered_no_replay (0.67s)
+=== RUN   TestCapturedEviction
+=== RUN   TestCapturedEviction/delivered
+    captured_test.go:127: after 500ms quiet: original=1 replay_requests_since_warmup=0
+    captured_test.go:144: before revisit: original=0 replacement=2 extra_replay_requests=0 last_start=0
+=== RUN   TestCapturedEviction/withheld
+    captured_test.go:127: after 500ms quiet: original=2 replay_requests_since_warmup=0
+    captured_test.go:144: before revisit: original=0 replacement=2 extra_replay_requests=1 last_start=1
+=== RUN   TestCapturedEviction/withheld_no_replay
+    captured_test.go:127: after 500ms quiet: original=2 replay_requests_since_warmup=0
+    captured_test.go:144: before revisit: original=1 replacement=2 extra_replay_requests=0 last_start=0
+=== RUN   TestCapturedEviction/delivered_no_replay
+    captured_test.go:127: after 500ms quiet: original=1 replay_requests_since_warmup=0
+    captured_test.go:144: before revisit: original=0 replacement=2 extra_replay_requests=0 last_start=0
+--- PASS: TestCapturedEviction (2.67s)
+    --- PASS: TestCapturedEviction/delivered (0.67s)
+    --- PASS: TestCapturedEviction/withheld (0.67s)
+    --- PASS: TestCapturedEviction/withheld_no_replay (0.67s)
+    --- PASS: TestCapturedEviction/delivered_no_replay (0.67s)
+=== RUN   TestCapturedEviction
+=== RUN   TestCapturedEviction/delivered
+    captured_test.go:127: after 500ms quiet: original=1 replay_requests_since_warmup=0
+    captured_test.go:144: before revisit: original=0 replacement=2 extra_replay_requests=0 last_start=0
+=== RUN   TestCapturedEviction/withheld
+    captured_test.go:127: after 500ms quiet: original=2 replay_requests_since_warmup=0
+    captured_test.go:144: before revisit: original=0 replacement=2 extra_replay_requests=1 last_start=1
+=== RUN   TestCapturedEviction/withheld_no_replay
+    captured_test.go:127: after 500ms quiet: original=2 replay_requests_since_warmup=0
+    captured_test.go:144: before revisit: original=1 replacement=2 extra_replay_requests=0 last_start=0
+=== RUN   TestCapturedEviction/delivered_no_replay
+    captured_test.go:127: after 500ms quiet: original=1 replay_requests_since_warmup=0
+    captured_test.go:144: before revisit: original=0 replacement=2 extra_replay_requests=0 last_start=0
+--- PASS: TestCapturedEviction (2.68s)
+    --- PASS: TestCapturedEviction/delivered (0.67s)
+    --- PASS: TestCapturedEviction/withheld (0.67s)
+    --- PASS: TestCapturedEviction/withheld_no_replay (0.67s)
+    --- PASS: TestCapturedEviction/delivered_no_replay (0.67s)
+PASS
+ok  	github.com/llm-d/llm-d-router/pkg/kvevents	8.069s

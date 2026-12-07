@@ -1,0 +1,210 @@
+[
+  {
+    "fault": false,
+    "later_event": false,
+    "relay": [
+      {
+        "topic": "A",
+        "sequence": 10,
+        "dropped": false,
+        "payload_bytes": 32
+      },
+      {
+        "topic": "B",
+        "sequence": 10,
+        "dropped": false,
+        "payload_bytes": 32
+      },
+      {
+        "topic": "A",
+        "sequence": 11,
+        "dropped": false,
+        "payload_bytes": 32
+      },
+      {
+        "topic": "B",
+        "sequence": 11,
+        "dropped": false,
+        "payload_bytes": 32
+      }
+    ],
+    "received": [
+      [
+        "A",
+        10
+      ],
+      [
+        "B",
+        10
+      ],
+      [
+        "A",
+        11
+      ],
+      [
+        "B",
+        11
+      ]
+    ],
+    "observed_gap": false
+  },
+  {
+    "fault": true,
+    "later_event": false,
+    "relay": [
+      {
+        "topic": "A",
+        "sequence": 10,
+        "dropped": false,
+        "payload_bytes": 32
+      },
+      {
+        "topic": "B",
+        "sequence": 10,
+        "dropped": false,
+        "payload_bytes": 32
+      },
+      {
+        "topic": "A",
+        "sequence": 11,
+        "dropped": true,
+        "payload_bytes": 32
+      },
+      {
+        "topic": "B",
+        "sequence": 11,
+        "dropped": false,
+        "payload_bytes": 32
+      }
+    ],
+    "received": [
+      [
+        "A",
+        10
+      ],
+      [
+        "B",
+        10
+      ],
+      [
+        "B",
+        11
+      ]
+    ],
+    "observed_gap": false
+  },
+  {
+    "fault": false,
+    "later_event": true,
+    "relay": [
+      {
+        "topic": "A",
+        "sequence": 10,
+        "dropped": false,
+        "payload_bytes": 32
+      },
+      {
+        "topic": "B",
+        "sequence": 10,
+        "dropped": false,
+        "payload_bytes": 32
+      },
+      {
+        "topic": "A",
+        "sequence": 11,
+        "dropped": false,
+        "payload_bytes": 32
+      },
+      {
+        "topic": "B",
+        "sequence": 11,
+        "dropped": false,
+        "payload_bytes": 32
+      },
+      {
+        "topic": "A",
+        "sequence": 12,
+        "dropped": false,
+        "payload_bytes": 32
+      }
+    ],
+    "received": [
+      [
+        "A",
+        10
+      ],
+      [
+        "B",
+        10
+      ],
+      [
+        "A",
+        11
+      ],
+      [
+        "B",
+        11
+      ],
+      [
+        "A",
+        12
+      ]
+    ],
+    "observed_gap": false
+  },
+  {
+    "fault": true,
+    "later_event": true,
+    "relay": [
+      {
+        "topic": "A",
+        "sequence": 10,
+        "dropped": false,
+        "payload_bytes": 32
+      },
+      {
+        "topic": "B",
+        "sequence": 10,
+        "dropped": false,
+        "payload_bytes": 32
+      },
+      {
+        "topic": "A",
+        "sequence": 11,
+        "dropped": true,
+        "payload_bytes": 32
+      },
+      {
+        "topic": "B",
+        "sequence": 11,
+        "dropped": false,
+        "payload_bytes": 32
+      },
+      {
+        "topic": "A",
+        "sequence": 12,
+        "dropped": false,
+        "payload_bytes": 32
+      }
+    ],
+    "received": [
+      [
+        "A",
+        10
+      ],
+      [
+        "B",
+        10
+      ],
+      [
+        "B",
+        11
+      ],
+      [
+        "A",
+        12
+      ]
+    ],
+    "observed_gap": true
+  }
+]
